@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "annotation-manager"
+version = "1.0.0"
+description = "A clean and efficient local data annotation management service."
+readme = "README.md"
+requires-python = ">=3.6"
+authors = [
+    { name = "Zachary" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Private :: Do Not Upload",
+]
+dependencies = [
+    "django>=1.10,<2.0",
+]
+
+[project.scripts]
+start = "run_annotation:main"
